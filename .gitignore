@@ -1,0 +1,56 @@
+# IDE / 工作区内部文件
+.trae/
+copilot-worktrees/
+
+# 嵌套仓库（如作为子项目可改为 submodule 后移除本行）
+securing-your-code/
+
+# macOS / Windows 系统文件
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 日志 / 临时文件
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# 环境配置
+.env
+.env.*
+!.env.example
+
+# 构建产物
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Java
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# 包管理
+.npm/
+.yarn/
+.pnpm-store/
